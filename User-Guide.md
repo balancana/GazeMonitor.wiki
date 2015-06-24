@@ -6,4 +6,8 @@ Main window will show calculated deviation angles, but these values are unreliab
 
 ## Head positioning
 
-For best results, it is advisable to place the subject's head in the middle of the "trackbox". This can be done by clicking 
+For best results, it is advisable to place the subject's head in the middle of the "trackbox". This can be done by clicking Tools -> Trackbox Viewer.
+
+## Calibration
+
+## Accuracy test
