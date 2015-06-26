@@ -9,6 +9,7 @@ Main window will show calculated deviation angles, but these values are unreliab
 For best results, it is advisable to place the subject's head in the middle of the "trackbox". This can be done by clicking **Tools -> Trackbox Viewer**.
 
 The following (or similar) image will be displayed:
+
 ![Trackbox](https://raw.githubusercontent.com/wiki/balancana/GazeMonitor/trackbox.png)
 
 Red circle represents right eye position, and green circle represents left eye position relative to the tracker. Size of the circle represents distance from the tracker (z axis). Non-filled circle in the middle represents position in the center of the trackbox. To position the head in the center, locate red and green circle near the center so their size closely matches the size of the center circle (like displayed on the image).
@@ -21,8 +22,16 @@ Press **Esc** when done with this step.
 
 ## Calibration
 
-After the head is positioned, calibration process can be started with "Calibration -> New...". 
+After the head is positioned, calibration process can be started with "Calibration -> New...". Calibration is done in two steps, because each eye is calibrated individually. Subjects need to follow the black circle on the screen with one eye being calibrated while the other is covered.
+
+Tracker should be calibrated for each different individual and different types of eye wear.
 
 Press **Esc** to cancel the calibration if needed.
 
 ## Accuracy test
+
+After calibration is done, it is good idea to test the accuracy with "Tools -> Accuracy Test". Gaze points will be displayed on the screen for each eye, and it is possible to determine the accuracy by "aiming" at the displayed targets. 
+
+If accuracy is satisfying, you can save the calibration with "Calibration -> Save As..". Next time you can load the calibration file with "Calibration -> Load..." without the need to recalibrate. 
+
+Press **Esc** when done with this step.
