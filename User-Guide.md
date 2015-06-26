@@ -35,3 +35,7 @@ After calibration is done, it is good idea to test the accuracy with "Tools -> A
 If accuracy is satisfying, you can save the calibration with "Calibration -> Save As..". Next time you can load the calibration file with "Calibration -> Load..." without the need to recalibrate. 
 
 Press **Esc** when done with this step.
+
+## Calibration Plot
+
+After calibration is saved, quality can also be determined with Calibration Plot. This tool will display points used in the calibration and calculated points for each eye according to the best model. In good calibration result, points will be less scattered and closer to their respective points.  
