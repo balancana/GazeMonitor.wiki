@@ -39,3 +39,13 @@ Press **Esc** when done with this step.
 ## Calibration Plot
 
 After calibration is saved, quality can also be determined with Calibration Plot. This tool will display points used in the calibration and calculated points for each eye according to the best model. In good calibration result, points will be less scattered and closer to their respective points.  
+
+## Measurements
+
+GazeMonitor will now display measured deviation angles in degrees on it's main window. 
+
+**Angle At Distance** is a calculated angle between visual axises of eyes or deviation angle assuming subject is looking at the distance.
+
+**Angle At Screen** is a deviation angle assuming subject is looking at the screen.
+
+**Eso** or **Exo** are deviation types (Eso-deviation or Exo-deviation respectively).
