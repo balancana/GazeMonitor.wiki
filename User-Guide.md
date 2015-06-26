@@ -8,9 +8,10 @@ Main window will show calculated deviation angles, but these values are unreliab
 
 For best results, it is advisable to place the subject's head in the middle of the "trackbox". This can be done by clicking **Tools -> Trackbox Viewer**.
 
-The following screen will be displayed:
+The following (or similar) image will be displayed:
 ![Trackbox](https://raw.githubusercontent.com/wiki/balancana/GazeMonitor/trackbox.png)
 
+**R**ed circle represents **R**ight eye position, and green circle represents left position.
 
 
 ## Calibration
