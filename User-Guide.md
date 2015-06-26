@@ -11,8 +11,9 @@ For best results, it is advisable to place the subject's head in the middle of t
 The following (or similar) image will be displayed:
 ![Trackbox](https://raw.githubusercontent.com/wiki/balancana/GazeMonitor/trackbox.png)
 
-**R**ed circle represents **R**ight eye position, and green circle represents left position.
+Red circle represents right eye position, and green circle represents left eye position relative to the tracker. 
 
+Note: convention **R**ed = **R**ight eye and Green = Left eye is used as a convention in GazeMonitor.
 
 ## Calibration
 
