@@ -15,10 +15,14 @@ Red circle represents right eye position, and green circle represents left eye p
 
 Note: **R**ed = **R**ight eye and Green = Left eye is used as a general convention in GazeMonitor.
 
-Here is also a good opportunity to test if eye tracker can track eyes individually. By covering one eye with the hand (or other non-transparent object), the circle representing that eye should disappear from the screen while the other is still shown. If both circles disappear, it means eye tracker can't track one eye only. This issue was found with Tobii REX.
+Here is also a good opportunity to test if eye tracker can track eyes individually. By covering one eye with the hand (or other non-transparent object), the circle representing that eye should disappear from the screen while the other is still shown. If both circles disappear eventually, it means eye tracker can't track one eye only. This issue was found with Tobii REX.
+
+Press **Esc** when done with this step.
 
 ## Calibration
 
 After the head is positioned, calibration process can be started with "Calibration -> New...". 
+
+Press **Esc** to cancel the calibration if needed.
 
 ## Accuracy test
