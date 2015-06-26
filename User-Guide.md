@@ -13,7 +13,9 @@ The following (or similar) image will be displayed:
 
 Red circle represents right eye position, and green circle represents left eye position relative to the tracker. 
 
-Note: convention **R**ed = **R**ight eye and Green = Left eye is used as a convention in GazeMonitor.
+Note: **R**ed = **R**ight eye and Green = Left eye is used as a general convention in GazeMonitor.
+
+
 
 ## Calibration
 
