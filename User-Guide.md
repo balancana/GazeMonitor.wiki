@@ -12,7 +12,7 @@ The following (or similar) image will be displayed:
 
 ![Trackbox](https://raw.githubusercontent.com/wiki/balancana/GazeMonitor/trackbox.png)
 
-Red circle represents right eye position, and green circle represents left eye position relative to the tracker. Size of the circle represents distance from the tracker (z axis). Non-filled circle in the middle represents position in the center of the trackbox. To position the head in the center, locate red and green circle near the center so their size closely matches the size of the center circle (like displayed on the image).
+Red circle represents right eye position, and green circle represents left eye position relative to the tracker. Size of the circle represents distance from the tracker (z axis). Non-filled circle in the middle represents position in the center of the trackbox. To position the head in the center, locate red and green circle near the center so their size closely matches the size of the center circle (like displayed on the image above).
 
 Note: **R**ed = **R**ight eye and Green = Left eye is used as a general convention in GazeMonitor.
 
