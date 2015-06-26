@@ -22,7 +22,7 @@ Press **Esc** when done with this step.
 
 ## Calibration
 
-After the head is positioned, calibration process can be started with "Calibration -> New...". Calibration is done in two steps, because each eye is calibrated individually. Subjects need to follow the black circle on the screen with one eye being calibrated while the other is covered.
+After the head is positioned, calibration process can be started with "Calibration -> New". Calibration is done in two steps, because each eye is calibrated individually. Subjects need to follow the black circle on the screen with one eye being calibrated while the other is covered.
 
 Tracker should be calibrated for each different individual and different types of eye wear.
 
