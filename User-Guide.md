@@ -11,12 +11,14 @@ For best results, it is advisable to place the subject's head in the middle of t
 The following (or similar) image will be displayed:
 ![Trackbox](https://raw.githubusercontent.com/wiki/balancana/GazeMonitor/trackbox.png)
 
-Red circle represents right eye position, and green circle represents left eye position relative to the tracker. 
+Red circle represents right eye position, and green circle represents left eye position relative to the tracker. Size of the circle represents distance from the tracker (z axis). Non-filled circle in the middle represents position in the center of the trackbox. To position the head in the center, locate red and green circle near the center so their size closely matches the size of the center circle (like displayed on the image).
 
 Note: **R**ed = **R**ight eye and Green = Left eye is used as a general convention in GazeMonitor.
 
-
+Here is also a good opportunity to test if eye tracker can track eyes individually. By covering one eye with the hand (or other non-transparent object), the circle representing that eye should disappear from the screen while the other is still shown. If both circles disappear, it means eye tracker can't track one eye only. This issue was found with Tobii REX.
 
 ## Calibration
+
+After the head is positioned, calibration process can be started with "Calibration -> New...". 
 
 ## Accuracy test
